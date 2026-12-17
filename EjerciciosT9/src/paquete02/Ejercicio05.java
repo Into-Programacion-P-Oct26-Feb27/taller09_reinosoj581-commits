@@ -24,7 +24,6 @@ public class Ejercicio05 {
         int[] ventas = new int[5];
         String[] dias = new String[5];
         String reporte = "";
-
         dias[0] = "Lunes";
         dias[1] = "Martes";
         dias[2] = "Miércoles";
@@ -35,7 +34,6 @@ public class Ejercicio05 {
             System.out.printf("Ingrese el valor de ventas del día %s\n",
                     dias[i]);
             ventas[i] = entrada.nextInt();
-
             while (ventas[i] < 0) {
                 System.out.println("Valor inválido, ingrese un número "
                         + "mayor o igual a 0");
