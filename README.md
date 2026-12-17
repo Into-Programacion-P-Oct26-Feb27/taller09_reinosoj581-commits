@@ -1,6 +1,6 @@
 # Taller 9 (Laboratorio)
 ## Construcción de programas usando arreglos unidimensionales
-
+Integrantes: Dennis Sigcho, Bryan Armijos
 Revisar los ejercicios propuestos en el proyecto de Netbeans denominado: **EjerciciosT9**
 
 ## Parte A (en el paquete **paquet01**)
